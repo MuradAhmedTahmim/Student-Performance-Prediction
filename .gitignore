@@ -1,17 +1,5 @@
-# Python-generated files
 __pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-
-# artifacts
-
-# Virtual environments
-.venv
-
-# Log files (but keep the logs directory structure)
-logs/*.log
-logs/**/*.log
+*.pyc
+.venv/
+.idea/
+.vscode/
